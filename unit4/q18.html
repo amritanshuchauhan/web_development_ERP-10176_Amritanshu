@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Web Page</title>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+<input type="number" id="a">
+<input type="number" id="b">
+<br><br>
+
+<button onclick="add()">Add</button>
+
+<p id="result"></p>
+
+<script>
+    function add() {
+        var x = Number(document.getElementById("a").value);
+        var y = Number(document.getElementById("b").value);
+
+        document.getElementById("result").innerHTML =
+            "Sum = " + (x + y);
+    }
+</script>
+
+</body>
+</html>
